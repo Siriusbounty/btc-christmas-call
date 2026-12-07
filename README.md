@@ -10,7 +10,7 @@ A make.fun bounty entry for **Christmas Day Bitcoin Call: The Best-Reasoned BTC 
 
 > Bitcoin closes Christmas Day 2026 at $48,000 (range $42,000–$54,000, 60% confidence).
 
-787 characters, one text, one price.
+719 characters, one text, one price. (v2 — see main.py docstring for the fix notes.)
 
 ## How to run
 
